@@ -1,0 +1,5 @@
+chuoi = input("Enter your number :")
+kieu_ds = chuoi.split(",")
+kieu_tuple = tuple(kieu_ds)
+print("Danh sách kiểu chuỗi :", kieu_ds)
+print(" Danh sách kiểu tuple :", kieu_tuple) 
